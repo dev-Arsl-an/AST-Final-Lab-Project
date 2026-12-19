@@ -28,9 +28,17 @@ See [Part A documentation](Part-A-Cucumber/README.md) for setup instructions, te
 
 ## Part B — Cypress
 
-End-to-end functional testing, assertions, aliases, hooks and reusable custom commands.
+End-to-end functional testing, assertions, aliases,
+hooks and reusable custom commands using SauceDemo.
 
-Status: In progress.
+- Task 1: Six functional tests
+- Task 2: Six advanced tests
+- Total: 12 automated tests
+
+See [Part B documentation](Part-B-Cypress/README.md)
+for setup instructions and test execution commands.
+
+Status: Completed.
 
 ## Part C — DVWA
 
